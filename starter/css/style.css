@@ -197,4 +197,4 @@ margin: 0;}
   /* After changing the columns, the browser displays it in the most efficient format. It uses the size given and makes even rows that fill the window. */
 
 /* S2: Growing cards */
-  /*  */
+  /* The cards stay evenly spaced with the flex value, whereas without it, they displace themselves when the window shrinks. */
